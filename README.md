@@ -1,10 +1,4 @@
 <h1 align="center" id="title">JobLane</h1>
-
-<h2>🚀 Demo</h2>
-
-[Website](https://joblane.vercel.app/)<br />
-
-  
   
 <h2>🧐 Features</h2>
 
